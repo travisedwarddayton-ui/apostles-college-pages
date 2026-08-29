@@ -1,0 +1,18 @@
+{
+ "crm": {
+  "institution_name": "Concordia Lutheran Theological Seminary, St. Catharines",
+  "state": null,
+  "tradition": "Lutheran",
+  "tradition_note": null,
+  "tradition_source": null,
+  "accreditor": null,
+  "enrollment": 21,
+  "enrollment_estimated": false,
+  "populi_confirmed": true,
+  "populi_evidence_url": "https://clts.populiweb.com/",
+  "website": null
+ },
+ "pages": [],
+ "fetched_at": "2026-07-14",
+ "website_discovered": false
+}

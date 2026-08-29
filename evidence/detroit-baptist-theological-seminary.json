@@ -1,0 +1,18 @@
+{
+ "crm": {
+  "institution_name": "Detroit Baptist Theological Seminary",
+  "state": null,
+  "tradition": "Baptist",
+  "tradition_note": null,
+  "tradition_source": null,
+  "accreditor": null,
+  "enrollment": 100,
+  "enrollment_estimated": true,
+  "populi_confirmed": true,
+  "populi_evidence_url": "https://dbts.populiweb.com/",
+  "website": null
+ },
+ "pages": [],
+ "fetched_at": "2026-07-14",
+ "website_discovered": false
+}

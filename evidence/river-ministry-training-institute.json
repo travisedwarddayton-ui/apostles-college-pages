@@ -1,0 +1,18 @@
+{
+ "crm": {
+  "institution_name": "River Ministry Training Institute",
+  "state": null,
+  "tradition": "Pentecostal/Charismatic",
+  "tradition_note": null,
+  "tradition_source": null,
+  "accreditor": null,
+  "enrollment": 50,
+  "enrollment_estimated": true,
+  "populi_confirmed": true,
+  "populi_evidence_url": "https://riverministrytraininginstitution.populiweb.com/",
+  "website": null
+ },
+ "pages": [],
+ "fetched_at": "2026-07-14",
+ "website_discovered": false
+}

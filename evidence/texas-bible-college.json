@@ -1,0 +1,26 @@
+{
+ "crm": {
+  "institution_name": "Texas Bible College",
+  "state": null,
+  "tradition": "Oneness Pentecostal (UPCI)",
+  "tradition_note": "Texas District, United Pentecostal Church Intl",
+  "tradition_source": "https://www.tbcnow.com/",
+  "accreditor": null,
+  "enrollment": 60,
+  "enrollment_estimated": true,
+  "populi_confirmed": true,
+  "populi_evidence_url": "https://tbcnowonline.populiweb.com/",
+  "website": "https://www.tbcnow.com"
+ },
+ "pages": [
+  {
+   "url": "https://www.tbcnow.com",
+   "text": "Home | Texas Bible College top of page TEXAS BIBLE COLLEGE IS \"WHERE MINISTRY HAPPENS!\" EQUIPPING APOSTOLIC LEADERS TO CHANGE THE WORLD Student Life Events Admissions Shop TBC CONTACT US admissions@tbcnow.com | 1 (833) TBC-1964 OWNED & OPERATED BY TEXAS DISTRICT, UPCI AFFILIATED WITH THE UNITED PENTECOSTAL CHURCH INTERNATION AL 3900 College Dr, Lufkin, TX 75901, USA bottom of page"
+  },
+  {
+   "url": "https://www.tbcnow.com/apply",
+   "text": "Admissions | Texas Bible College top of page APPLICATIONS ARE OPEN JOIN THE TBC FAMILY TODAY! FINANCIAL INFORMATION On-Campus Distance Learning ADMISSIONS PROCESS Learn More ACADEMIC REQUIREMENTS Learn More FREQUENTLY ASKED QUESTIONS Learn More Campus Application Distance Learning Application Early Application Fee: $50 | Regular Application Fee: $100 Please note: early application ends 6 weeks prior to the beginning of the semester you are applying for. If you have any questions please contact the Admissions Office. bottom of page"
+  }
+ ],
+ "fetched_at": "2026-07-14"
+}

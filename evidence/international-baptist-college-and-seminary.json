@@ -1,0 +1,22 @@
+{
+ "crm": {
+  "institution_name": "International Baptist College & Seminary",
+  "state": "AZ",
+  "tradition": "Baptist",
+  "tradition_note": null,
+  "tradition_source": "name-derived",
+  "accreditor": "TRACS (Category IV; Reaffirmation III 2025)",
+  "enrollment": 78,
+  "enrollment_estimated": false,
+  "populi_confirmed": true,
+  "populi_evidence_url": "https://www.ibcs.edu/payment-terms/",
+  "website": "https://ibcs.edu"
+ },
+ "pages": [
+  {
+   "url": "https://ibcs.edu",
+   "text": "Mentoring For Ministry | IBCS"
+  }
+ ],
+ "fetched_at": "2026-07-14"
+}

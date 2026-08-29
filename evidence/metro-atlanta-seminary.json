@@ -1,0 +1,17 @@
+{
+ "crm": {
+  "institution_name": "Metro Atlanta Seminary",
+  "state": "GA",
+  "tradition": "Reformed/Presbyterian",
+  "tradition_note": "Founded by PCA elders; Westminster confessions",
+  "tradition_source": "https://logosseminaryguide.com/metro-atlanta-seminary/",
+  "accreditor": "Association of Reformed Theological Seminaries (ARTS)",
+  "enrollment": 60,
+  "enrollment_estimated": false,
+  "populi_confirmed": true,
+  "populi_evidence_url": "https://metroatlantaseminary.org/student-resources/registration/",
+  "website": "https://metroatlantaseminary.org"
+ },
+ "pages": [],
+ "fetched_at": "2026-07-14"
+}

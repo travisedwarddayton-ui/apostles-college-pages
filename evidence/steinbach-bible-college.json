@@ -1,0 +1,18 @@
+{
+ "crm": {
+  "institution_name": "Steinbach Bible College",
+  "state": null,
+  "tradition": "Anabaptist/Mennonite",
+  "tradition_note": null,
+  "tradition_source": null,
+  "accreditor": null,
+  "enrollment": 126,
+  "enrollment_estimated": false,
+  "populi_confirmed": true,
+  "populi_evidence_url": "https://sbcollege.populiweb.com/",
+  "website": null
+ },
+ "pages": [],
+ "fetched_at": "2026-07-14",
+ "website_discovered": false
+}

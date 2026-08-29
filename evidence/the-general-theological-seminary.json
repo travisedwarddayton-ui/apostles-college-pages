@@ -1,0 +1,18 @@
+{
+ "crm": {
+  "institution_name": "The General Theological Seminary",
+  "state": null,
+  "tradition": "Anglican/Episcopal",
+  "tradition_note": null,
+  "tradition_source": "name-derived",
+  "accreditor": null,
+  "enrollment": 53,
+  "enrollment_estimated": false,
+  "populi_confirmed": true,
+  "populi_evidence_url": "https://gts.populiweb.com/",
+  "website": null
+ },
+ "pages": [],
+ "fetched_at": "2026-07-14",
+ "website_discovered": false
+}

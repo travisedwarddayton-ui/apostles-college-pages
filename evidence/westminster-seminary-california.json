@@ -1,0 +1,22 @@
+{
+ "crm": {
+  "institution_name": "Westminster Seminary California",
+  "state": "CA",
+  "tradition": "Reformed/Presbyterian",
+  "tradition_note": null,
+  "tradition_source": "name-derived",
+  "accreditor": "ATS; WSCUC",
+  "enrollment": 108,
+  "enrollment_estimated": false,
+  "populi_confirmed": true,
+  "populi_evidence_url": "https://www.wscal.edu/login-information/",
+  "website": "https://www.wscal.edu"
+ },
+ "pages": [
+  {
+   "url": "https://www.wscal.edu",
+   "text": "Westminster Seminary California | Reformed Seminary"
+  }
+ ],
+ "fetched_at": "2026-07-14"
+}

@@ -1,0 +1,18 @@
+{
+ "crm": {
+  "institution_name": "Semin\u00e1rio Martin Bucer Portugal",
+  "state": null,
+  "tradition": "Reformed/Presbyterian",
+  "tradition_note": null,
+  "tradition_source": null,
+  "accreditor": null,
+  "enrollment": 30,
+  "enrollment_estimated": true,
+  "populi_confirmed": true,
+  "populi_evidence_url": "https://martinbucer.populiweb.com/",
+  "website": null
+ },
+ "pages": [],
+ "fetched_at": "2026-07-14",
+ "website_discovered": false
+}

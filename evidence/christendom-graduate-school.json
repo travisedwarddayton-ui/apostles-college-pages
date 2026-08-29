@@ -1,0 +1,18 @@
+{
+ "crm": {
+  "institution_name": "Christendom Graduate School",
+  "state": null,
+  "tradition": "Catholic",
+  "tradition_note": null,
+  "tradition_source": "name-derived",
+  "accreditor": null,
+  "enrollment": 143,
+  "enrollment_estimated": false,
+  "populi_confirmed": true,
+  "populi_evidence_url": "https://christendomgradschool.populiweb.com/",
+  "website": null
+ },
+ "pages": [],
+ "fetched_at": "2026-07-14",
+ "website_discovered": false
+}

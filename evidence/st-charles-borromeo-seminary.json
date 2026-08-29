@@ -1,0 +1,18 @@
+{
+ "crm": {
+  "institution_name": "St. Charles Borromeo Seminary",
+  "state": null,
+  "tradition": "Catholic",
+  "tradition_note": null,
+  "tradition_source": null,
+  "accreditor": null,
+  "enrollment": 141,
+  "enrollment_estimated": false,
+  "populi_confirmed": true,
+  "populi_evidence_url": "https://scs.populiweb.com/",
+  "website": null
+ },
+ "pages": [],
+ "fetched_at": "2026-07-14",
+ "website_discovered": false
+}

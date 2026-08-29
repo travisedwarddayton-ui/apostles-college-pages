@@ -1,0 +1,18 @@
+{
+ "crm": {
+  "institution_name": "New England Catholic Biblical School",
+  "state": null,
+  "tradition": "Catholic",
+  "tradition_note": null,
+  "tradition_source": null,
+  "accreditor": null,
+  "enrollment": 150,
+  "enrollment_estimated": true,
+  "populi_confirmed": true,
+  "populi_evidence_url": "https://necbs.populiweb.com/",
+  "website": null
+ },
+ "pages": [],
+ "fetched_at": "2026-07-14",
+ "website_discovered": false
+}

@@ -1,0 +1,17 @@
+{
+ "crm": {
+  "institution_name": "Mid-Atlantic Christian University",
+  "state": "NC",
+  "tradition": "Restoration/Churches of Christ",
+  "tradition_note": "Christian Churches/Churches of Christ",
+  "tradition_source": "https://en.wikipedia.org/wiki/Mid-Atlantic_Christian_University",
+  "accreditor": "SACSCOC",
+  "enrollment": 140,
+  "enrollment_estimated": false,
+  "populi_confirmed": true,
+  "populi_evidence_url": "https://www.macuniversity.edu/my-macu/",
+  "website": "https://www.macuniversity.edu"
+ },
+ "pages": [],
+ "fetched_at": "2026-07-14"
+}

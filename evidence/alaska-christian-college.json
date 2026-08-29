@@ -1,0 +1,22 @@
+{
+ "crm": {
+  "institution_name": "Alaska Christian College",
+  "state": null,
+  "tradition": "Non-denominational Evangelical",
+  "tradition_note": "Evangelical Covenant Church (Alaska)",
+  "tradition_source": "https://www.alaskacovenant.org/about-us/",
+  "accreditor": null,
+  "enrollment": 64,
+  "enrollment_estimated": false,
+  "populi_confirmed": true,
+  "populi_evidence_url": "https://akcc.populiweb.com/",
+  "website": "https://www.alaskacovenant.org"
+ },
+ "pages": [
+  {
+   "url": "https://www.alaskacovenant.org",
+   "text": "Alaska Conference of the Evangelical Covenant Church \u2013 Connection point for Alaska Conference Ministries Skip to content CONGREGATIONAL & PASTORAL OVERSIGHT RESOURCING MINISTRIES CARING IN COMMUNITIES RESOURCING CHURCHES SHEPHERDING LEADERS RESOURCING LOCAL CHURCHES SHEPHERDING LEADERS THROUGH CARE, OVERSIGHT, & RESOURCING ECC Hope of the Gospel Evangelism Summit All sessions from the recent summit are now available free online. Through prayer, real-life scenarios, and Spirit-led tools, these resources will equip you to share the hope of the gospel in everyday moments. An email address is required for access. One Covenant Community Grant Award The Alaska Conference is included in the $8.1 million grant awarded to North Park University from the Lily Endowment, Inc. Read the latest edition of the Sinew This edition highlights the Annual Meeting Conference held in Anchorage in April as well as other ministries around the conference."
+  }
+ ],
+ "fetched_at": "2026-07-14"
+}

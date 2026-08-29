@@ -1,0 +1,22 @@
+{
+ "crm": {
+  "institution_name": "Colgate Rochester Crozer Divinity School",
+  "state": "NY",
+  "tradition": "Baptist",
+  "tradition_note": "American Baptist Churches USA",
+  "tradition_source": "https://en.wikipedia.org/wiki/Colgate_Rochester_Crozer_Divinity_School",
+  "accreditor": "ATS",
+  "enrollment": 77,
+  "enrollment_estimated": null,
+  "populi_confirmed": true,
+  "populi_evidence_url": "https://www.crcds.edu/students",
+  "website": "https://www.crcds.edu"
+ },
+ "pages": [
+  {
+   "url": "https://www.crcds.edu",
+   "text": "CRCDS | Theological & Multi-Religious Studies"
+  }
+ ],
+ "fetched_at": "2026-07-14"
+}

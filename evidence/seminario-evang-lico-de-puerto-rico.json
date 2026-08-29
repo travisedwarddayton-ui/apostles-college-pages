@@ -1,0 +1,18 @@
+{
+ "crm": {
+  "institution_name": "Seminario Evang\u00e9lico de Puerto Rico",
+  "state": null,
+  "tradition": "Ecumenical/Interdenominational",
+  "tradition_note": null,
+  "tradition_source": null,
+  "accreditor": null,
+  "enrollment": 127,
+  "enrollment_estimated": false,
+  "populi_confirmed": true,
+  "populi_evidence_url": "https://sepr.populiweb.com/",
+  "website": null
+ },
+ "pages": [],
+ "fetched_at": "2026-07-14",
+ "website_discovered": false
+}
